@@ -5,7 +5,8 @@ import ckan.plugins.toolkit as toolkit
 def facetcollapse_default():
     '''facetcollapse helper function.'''
 
-    return toolkit.config.get('ckanext.facetcollapse.default', 'collapse')
+    # The option can be saved empty from the admin page
+    return toolkit.config.get('ckanext.facetcollapse.default') or 'collapse'
 
 
 class FacetcollapsePlugin(plugins.SingletonPlugin):
