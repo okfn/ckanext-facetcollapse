@@ -2,9 +2,13 @@
 
 Add proposed PRs here
 
- - [#13](https://github.com/okfn/ckanext-facetcollapse/pull/13) CKAN 2.12 support:
-   tests run on CKAN 2.11 and 2.12 (CKAN 2.10 is no longer tested) and new tests
-   for the dataset search and organization pages.
+# 0.1.4
+CKAN 2.12 support [#13](https://github.com/okfn/ckanext-facetcollapse/pull/13)
+ - The script works with Bootstrap 5 and Font Awesome 6
+ - An empty `ckanext.facetcollapse.default` falls back to `collapse`.
+ - Tests run on CKAN 2.11 and 2.12, with new tests for the dataset search and
+   organization pages. CKAN 2.10 and older are no longer supported.
+ - Fix `MANIFEST.in` and remove the Travis file.
 
 # 0.1.3
  - [#11](https://github.com/okfn/ckanext-facetcollapse/pull/11) Include facets collapsing on the organization page.
