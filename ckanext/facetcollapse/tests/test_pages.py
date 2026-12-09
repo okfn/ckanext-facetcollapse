@@ -11,15 +11,16 @@ ASSET_RE = re.compile(r'<script[^>]+src="([^"]*facetcollapse[^"]*\.js[^"]*)"')
 def _assert_collapsible_facets(app, response, default='collapse'):
     """ The page wraps the facets for our script and loads the script """
     body = response.body
-    assert 'class="filters" data-collapse-default="{}"'.format(default) in body
-    # Our facet heading, with the filter icon
-    assert '<i class="fa fa-filter"></i>' in body
+    assert 'id="facetcollapse-settings" data-collapse-default="{}"'.format(default) in body
+    # The facets of CKAN core, with our heading
+    assert 'class="filters"' in body
+    assert '<h2 class="module-heading">' in body
 
     asset = ASSET_RE.search(body)
     assert asset, 'The facetcollapse script is not included in the page'
     script = app.get(asset.group(1))
     assert script.status_code == 200
-    assert 'data-collapse-default' in script.body
+    assert 'facetcollapse-settings' in script.body
 
 
 @pytest.mark.usefixtures("with_plugins", "clean_db", "clean_index")
@@ -40,7 +41,9 @@ class TestCollapsibleFacets:
         response = app.get(toolkit.url_for("dataset.search", _tags_limit=0))
 
         assert response.status_code == 200
-        assert 'class="module-heading h2_tags"' in response.body
+        assert '<h2 class="module-heading h2_tags">' in response.body
+        # Only the facet in the URL is marked
+        assert response.body.count('class="module-heading h2_') == 1
 
     def test_organization_page(self, app):
         organization = factories.Organization()
