@@ -1,10 +1,10 @@
-.. image:: https://github.com/okfn/ckanext-facetcollapse/workflows/Tests%20Facet%20Collapse%20Extension%20on%20CKAN%202.10/badge.svg
-   :target: https://github.com/okfn/ckanext-facetcollapse/actions/workflows/test-ckan-2.10.yml
-   :alt: CKAN 2.10
-
 .. image:: https://github.com/okfn/ckanext-facetcollapse/workflows/Tests%20Facet%20Collapse%20Extension%20on%20CKAN%202.11/badge.svg
    :target: https://github.com/okfn/ckanext-facetcollapse/actions/workflows/test-ckan-2.11.yml
    :alt: CKAN 2.11
+
+.. image:: https://github.com/okfn/ckanext-facetcollapse/workflows/Tests%20Facet%20Collapse%20Extension%20on%20CKAN%202.12/badge.svg
+   :target: https://github.com/okfn/ckanext-facetcollapse/actions/workflows/test-ckan-2.12.yml
+   :alt: CKAN 2.12
 
 =====================
 ckanext-facetcollapse
@@ -12,7 +12,7 @@ ckanext-facetcollapse
 
 | This extension makes the search facets collapsible.
 | This includes facets for the dataset and organization pages.
-| 
+|
 .. image:: https://i.imgur.com/lTn4bZB.png
 
 
@@ -38,7 +38,7 @@ Some classes are added to each module, in case further styling is desirable:
 Requirements
 ------------
 
-This extension assumes that JQuery and Bootstrap are included (as they are by default).
+This extension runs on CKAN 2.11 and 2.12.
 
 
 ------------

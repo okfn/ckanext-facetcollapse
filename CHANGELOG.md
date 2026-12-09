@@ -2,6 +2,10 @@
 
 Add proposed PRs here
 
+ - [#13](https://github.com/okfn/ckanext-facetcollapse/pull/13) CKAN 2.12 support:
+   tests run on CKAN 2.11 and 2.12 (CKAN 2.10 is no longer tested) and new tests
+   for the dataset search and organization pages.
+
 # 0.1.3
  - [#11](https://github.com/okfn/ckanext-facetcollapse/pull/11) Include facets collapsing on the organization page.
    Also, tests started with GitHub actions.
