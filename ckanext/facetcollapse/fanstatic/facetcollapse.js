@@ -2,8 +2,9 @@
 (function ($) {
 
   var FILTERS = ".secondary .filters";
-  var ICON_COLLAPSED = "fa-square-caret-right";
-  var ICON_EXPANDED = "fa-square-caret-down";
+  // Font Awesome 6 names, plus the old Font Awesome 4 ones that themes may style
+  var ICON_COLLAPSED = "fa-square-caret-right fa-caret-square-o-right";
+  var ICON_EXPANDED = "fa-square-caret-down fa-caret-square-o-down";
 
   // Facets asked for in the URL with "Show more" (_FACET_NAME_limit=0)
   function facetsInUrl() {
@@ -73,7 +74,7 @@
         $module.children(".module-heading")
           .css("cursor", "pointer")
           .append(
-            '<i class="toggle-icon fa-regular ' + (expanded ? ICON_EXPANDED : ICON_COLLAPSED) + '" aria-hidden="true"></i>'
+            '<i class="toggle-icon fa fa-regular ' + (expanded ? ICON_EXPANDED : ICON_COLLAPSED) + '" aria-hidden="true"></i>'
           );
       });
     });
