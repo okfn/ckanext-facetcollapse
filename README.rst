@@ -23,7 +23,10 @@ There are four available default states, which can be set via the ``ckanext.face
 - Collapse empty: ``expand-navs``
 - Collapse none: ``expand-all``
 
-This settings can also be modified via the `Administrator Interface <http://docs.ckan.org/en/latest/sysadmin-guide.html#customizing-look-and-feel>`_:
+A facet with a filter applied, or asked for with "Show more", is always expanded.
+
+This settings can also be modified via the `Administrator Interface <http://docs.ckan.org/en/latest/sysadmin-guide.html#customizing-look-and-feel>`_.
+A value saved there is stored in the database and wins over the one in the configuration file:
 
 .. image:: https://i.imgur.com/CB4BkTy.png
 

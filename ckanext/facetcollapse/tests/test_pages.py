@@ -45,6 +45,15 @@ class TestCollapsibleFacets:
         # Only the facet in the URL is marked
         assert response.body.count('class="module-heading h2_') == 1
 
+    def test_dataset_search_with_active_filter(self, app):
+        """ A filter applied marks its item as active: the script expands that facet """
+        factories.Dataset(tags=[{"name": "economy"}])
+
+        response = app.get(toolkit.url_for("dataset.search", tags="economy"))
+
+        assert response.status_code == 200
+        assert response.body.count('<li class="nav-item  active">') == 1
+
     def test_organization_page(self, app):
         organization = factories.Organization()
         factories.Dataset(owner_org=organization["id"], tags=[{"name": "economy"}])

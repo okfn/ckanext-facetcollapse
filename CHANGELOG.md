@@ -2,6 +2,11 @@
 
 Add proposed PRs here
 
+# 0.1.5
+ - [#14](https://github.com/okfn/ckanext-facetcollapse/pull/14) A facet with a filter applied is always expanded,
+   whatever the default state is. It was collapsed and the user could not see what was filtering the results.
+ - [#14](https://github.com/okfn/ckanext-facetcollapse/pull/14) CI: test CKAN 2.11 with Python 3.11 (CKAN 2.11.8 dropped Python 3.10).
+
 # 0.1.4
 CKAN 2.12 support [#13](https://github.com/okfn/ckanext-facetcollapse/pull/13)
  - The script works with Bootstrap 5 and Font Awesome 6
