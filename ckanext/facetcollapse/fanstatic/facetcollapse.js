@@ -67,6 +67,11 @@
         }
       }
 
+      // a facet with a filter applied is always expanded: the user sees what is filtering
+      $modules.has(".nav-item.active").each(function () {
+        expand($(this));
+      });
+
       $modules.each(function () {
         var $module = $(this);
         var expanded = $module.children(".collapse").hasClass("show");

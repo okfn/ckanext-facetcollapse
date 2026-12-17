@@ -4,7 +4,7 @@ jobs:
   test:
     runs-on: ubuntu-latest
     container:
-      image: ckan/ckan-dev:2.11-py3.10
+      image: ckan/ckan-dev:2.11
       options: --user root
     services:
       solr:
